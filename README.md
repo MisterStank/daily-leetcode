@@ -35,3 +35,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | 784. Letter Case Permutation | Medium |
 | 2076. Process Restricted Friend Requests | Hard |
 | 1357. Apply Discount Every n Orders | Medium |
+| 1201. Ugly Number III | Medium |
