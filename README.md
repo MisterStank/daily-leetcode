@@ -37,3 +37,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | 1357. Apply Discount Every n Orders | Medium |
 | 1201. Ugly Number III | Medium |
 | 4264. First Matching Character From Both Ends | Easy |
+| 3561. Resulting String After Adjacent Removals | Medium |
