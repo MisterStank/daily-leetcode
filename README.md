@@ -2,7 +2,7 @@
 
 A place to solve one or more LeetCode problems each day and share the solutions.
 
-"Hard work beats talent when talent doesn't work hard." 
+> *"Hard work beats talent when talent doesn't work hard."*
 
 ## Progress
 
