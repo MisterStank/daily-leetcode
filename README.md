@@ -38,3 +38,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | 1201. Ugly Number III | Medium |
 | 4264. First Matching Character From Both Ends | Easy |
 | 3561. Resulting String After Adjacent Removals | Medium |
+| 2086. Minimum Number of Food Buckets to Feed the Hamsters | Medium |
