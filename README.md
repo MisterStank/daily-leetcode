@@ -44,3 +44,4 @@ DOOM
 | 462. Minimum Moves to Equal Array Elements II | Medium |
 | 1006. Clumsy Factorial | Medium |
 | 2295. Replace Elements in an Array | Medium |
+| 3732. Maximum Product of Three Elements After One Replacement | Medium |
