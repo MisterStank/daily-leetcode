@@ -45,3 +45,4 @@ DOOM
 | 1006. Clumsy Factorial | Medium |
 | 2295. Replace Elements in an Array | Medium |
 | 3732. Maximum Product of Three Elements After One Replacement | Medium |
+| 1844. Replace All Digits with Characters | Easy |
