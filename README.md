@@ -43,3 +43,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | 3732. Maximum Product of Three Elements After One Replacement | Medium |
 | 1844. Replace All Digits with Characters | Easy |
 | 3727. Maximum Alternating Sum of Squares | Medium |
+| 2033. Minimum Operations to Make a Uni-Value Grid | Medium |
