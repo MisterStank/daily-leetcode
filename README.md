@@ -48,3 +48,4 @@ Keep grinding!
 | 2033. Minimum Operations to Make a Uni-Value Grid | Medium |
 | 986. Interval List Intersections | Medium |
 | 1288. Remove Covered Intervals | Medium |
+| 3545. Minimum Deletions for At Most K Distinct Characters | Easy |
