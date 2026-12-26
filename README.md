@@ -49,3 +49,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | 986. Interval List Intersections | Medium |
 | 1288. Remove Covered Intervals | Medium |
 | 3545. Minimum Deletions for At Most K Distinct Characters | Easy |
+| 3842. Toggle Light Bulbs | Easy |
