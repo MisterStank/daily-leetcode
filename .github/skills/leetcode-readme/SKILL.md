@@ -12,8 +12,8 @@ Use this skill when adding README documentation for a LeetCode solution in this 
 1. Identify the problem from the supplied URL or details, then locate its solution folder. Inspect `solution.py` only if needed to disambiguate the folder.
 2. Use details supplied by the user when sufficient; otherwise consult the problem page for accurate metadata, examples, and constraints. Summarize the statement rather than copying it.
 3. Create or update `<solution-folder>/README.md` using the format below.
-4. Add the problem to the root `README.md` progress table if it is not already listed, following the table's existing style and ordering.
-5. Check the result for accuracy and run `git diff --check`.
+4. Add the problem to the root `README.md` progress table if it is not already listed, following the table's existing style and ordering. Link the problem title to `./<solution-folder>/README.md` using a relative Markdown link. Confirm the target README exists and that the displayed problem number and title match the selected solution folder.
+5. Check that progress-table links resolve to existing README files, review the result for accuracy, and run `git diff --check`.
 
 ## README format
 
