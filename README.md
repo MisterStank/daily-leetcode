@@ -51,3 +51,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | [3545. Minimum Deletions for At Most K Distinct Characters](./3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/README.md) | Easy |
 | [3842. Toggle Light Bulbs](./3842-Toggle-Light-Bulbs/README.md) | Easy |
 | [3894. Traffic Signal Color](./3894-Traffic-Signal-Color/README.md) | Easy |
+| [2053. Kth Distinct String in an Array](./2053-Kth-Distinct-String-in-an-Array/README.md) | Easy |
