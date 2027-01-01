@@ -4,6 +4,8 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 
 **Keep grinding!**
 
+**Happy New Year 2027**
+
 ## Progress
 
 | Problem | Difficulty |
