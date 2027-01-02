@@ -55,3 +55,4 @@ A place to solve one or more LeetCode problems each day and share the solutions.
 | [3894. Traffic Signal Color](./3894-Traffic-Signal-Color/README.md) | Easy |
 | [2053. Kth Distinct String in an Array](./2053-Kth-Distinct-String-in-an-Array/README.md) | Easy |
 | [1791. Find Center of Star Graph](./1791-Find-Center-of-Star-Graph/README.md) | Easy |
+| [1796. Second Largest Digit in a String](./1796-Second-Largest-Digit-in-a-String/README.md) | Easy |
